@@ -16,6 +16,12 @@ const ads = [
         name: "Loyi Sun Guard SPF 30 PA++ Sunscreen",
         image: "images/Loyi Sun Guard SPF 30 PA++ Sunscreen.webp",
         url: "https://touchonscreen.com/product.html?id=57",
+    },
+    {
+        website: "touchonscreen.com",
+        name: "Face Fresh Beauty Cream",
+        image: "images/Face Fresh Beauty Cream.webp",
+        url: "https://touchonscreen.com/product.html?id=54",
     }
     
 ];
